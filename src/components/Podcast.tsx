@@ -23,7 +23,8 @@ const episodes: Episode[] = [
   { youtubeId: '_cRzt8QT2hA', tag: 'Episode 07', title: 'Episode 07 — Risk Taker 2000 Podcast' },
   { youtubeId: '4u2qpV67Hl8', tag: 'Episode 08', title: 'Episode 08 — Risk Taker 2000 Podcast' },
   { youtubeId: 'GwEol-0l-88', tag: 'Episode 09', title: 'Episode 09 — Risk Taker 2000 Podcast' },
-  { youtubeId: '8vZtC1EY2qQ', tag: 'Episode 10', title: 'Episode 10 — Risk Taker 2000 Podcast' }
+  { youtubeId: '8vZtC1EY2qQ', tag: 'Episode 10', title: 'Episode 10 — Risk Taker 2000 Podcast' },
+  { youtubeId: '_ll9uoXRZJg', tag: 'Episode 11', title: 'Episode 11 — Risk Taker 2000 Podcast' }
 ];
 
 const upcoming = [
